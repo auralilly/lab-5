@@ -1,1 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NHL Standings | NHL.com</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
 
+    <header>
+        <h1>NHL STANDINGS</h1>
+    </header>
+
+    <div class="tabs">
+        <button class="tab active" data-tab="0">Eastern Conference</button>
+        <button class="tab" data-tab="1">Western Conference</button>
+        <button class="tab" data-tab="2">Division</button>
+        <button class="tab" data-tab="3">Wild Card</button>
+    </div>
+
+    <div class="container">
+        <h2 id="table-title">Eastern Conference Standings</h2>
+        
+        <table id="standings-table">
+            <thead>
+                <tr>
+                    <th>Rk</th>
+                    <th>Team</th>
+                    <th>GP</th>
+                    <th>W</th>
+                    <th>L</th>
+                    <th>OT</th>
+                    <th>PTS</th>
+                    <th>P%</th>
+                    <th>RW</th>
+                    <th>ROW</th>
+                    <th>GF</th>
+                    <th>GA</th>
+                    <th>DIFF</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- You can add more rows here or use JavaScript to populate -->
+                <tr>
+                    <td>1</td>
+                    <td class="team">
+                        <img src="https://assets.nhle.com/logos/nhl/svg/TOR_light.svg" alt="TOR">
+                        Toronto Maple Leafs
+                    </td>
+                    <td>82</td>
+                    <td>52</td>
+                    <td>21</td>
+                    <td>9</td>
+                    <td class="pts">113</td>
+                    <td>.689</td>
+                    <td>45</td>
+                    <td>48</td>
+                    <td>285</td>
+                    <td>220</td>
+                    <td class="diff">+65</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td class="team">
+                        <img src="https://assets.nhle.com/logos/nhl/svg/TBL_light.svg" alt="TBL">
+                        Tampa Bay Lightning
+                    </td>
+                    <td>82</td>
+                    <td>48</td>
+                    <td>25</td>
+                    <td>9</td>
+                    <td class="pts">105</td>
+                    <td>.640</td>
+                    <td>42</td>
+                    <td>45</td>
+                    <td>270</td>
+                    <td>230</td>
+                    <td class="diff">+40</td>
+                </tr>
+                <!-- Add more teams as needed -->
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        © 2026 NHL.com — Official National Hockey League Standings
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
